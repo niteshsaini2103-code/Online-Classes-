@@ -1,0 +1,6 @@
+{
+  "name": "Gurukul Live",
+  "description": "Bilingual (Hindi & English) online teaching platform with OTP login, role-based access, class joining, live video classroom, waiting room, teacher controls, collaborative whiteboard, and automatic attendance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
